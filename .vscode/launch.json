@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Service1Application<service1>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.service1.Service1Application",
+            "projectName": "service1",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
